@@ -1,0 +1,18 @@
+# Exclude raw and processed data
+data/
+
+# Exclude Nextflow working directories and logs
+work/
+.nextflow/
+.nextflow.log*
+
+# Exclude regenerated workflow outputs
+workflow_results/
+
+# Exclude Python cache files
+__pycache__/
+*.pyc
+
+# Exclude local environments
+.venv/
+.env
